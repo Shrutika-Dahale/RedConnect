@@ -1,0 +1,105 @@
+/* 🔝 Filter Section */
+.filter-block {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 30px 0 30px 0;   /* pushes it down from navbar */
+}
+
+/* Stylish Dropdowns */
+.filter-block select {
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  background-color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  min-width: 180px;
+}
+
+/* Hover Effect */
+.filter-block select:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Focus Effect */
+.filter-block select:focus {
+  box-shadow: 0 0 0 3px rgba(255, 77, 109, 0.3);
+}
+
+
+/* 📋 Header Row */
+.donor-header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.5fr 1fr 1fr 1fr 1fr 1fr;
+  padding: 10px 12px;   /*reduced from 16-18px */
+  background-color: #ff4d6d;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 14px;      /*slightly smaller */
+}
+
+/* 📋 Data Rows */
+.donor-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.5fr 1fr 1fr 1fr 1fr 1fr;
+  padding: 10px 12px;   /*reduced height */
+  margin-bottom: 8px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  font-size: 14px;      /* smaller text */
+  transition: 0.2s ease;
+}
+
+.donor-row:hover {
+  transform: scale(1.01);
+}
+/*loading message */
+.loading-msg {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  font-size: 15px;
+}
+
+/* no results message */
+.no-results {
+  text-align: center;
+  padding: 24px;
+  color: #888;
+  font-size: 15px;
+  font-weight: normal;
+}
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+
+  .donor-header {
+    display: none;   /* Hide table header on mobile */
+  }
+
+  .donor-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .donor-row div {
+    width: 100%;
+  }
+
+}

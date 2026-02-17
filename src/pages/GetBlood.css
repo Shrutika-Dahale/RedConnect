@@ -1,0 +1,251 @@
+/*Main Container*/
+.getblood-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 90px; /* space from navbar */
+  background-color: white;
+  box-sizing: border-box;
+}
+
+/*Filter Button*/
+.filter-block {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 35px; 
+}
+
+/* Stylish Dropdowns */
+.filter-block select {
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 25px;        
+  border: none;
+  outline: none;
+  background-color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  min-width: 180px;
+}
+
+/* Hover effect */
+.filter-block select:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+
+.filter-block select:focus {
+  box-shadow: 0 0 0 3px rgba(255, 77, 109, 0.3);
+}
+.getblood-btn{
+  background-color: rgb(244, 11, 11);
+  color:white;
+  border-radius: 25px;
+  padding:10px
+}
+
+/*Results Section*/
+.results-container {
+  width: 95%;
+  margin-top: 10px;
+}
+
+/* Remove card style - use table/row style */
+.donor-card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.5fr 1fr 1fr 1fr 1fr 1fr; 
+  padding: 10px 12px; 
+  margin-bottom: 8px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  align-items: center;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.donor-card:hover {
+  transform: scale(1.01);
+}
+
+/* Remove h3/p margins */
+.donor-card h3,
+.donor-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Header Row */
+.donor-header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.5fr 1fr 1fr 1fr 1fr 1fr;
+  padding: 10px 12px;
+  background-color: #ff4d6d;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+/* Confirmation Page Background */
+.confirmation-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  padding: 20px;
+}
+
+/* Main Card */
+.confirmation-card {
+  width: 350px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.confirmation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.confirmation-container h2 {
+  color: black;
+  margin-bottom: 20px;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* Info text styling */
+.confirmation-card p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Highlight labels */
+.confirmation-card strong {
+  color: navy;
+}
+
+/* Back button styling */
+.confirmation-container button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #d32f2f;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.confirmation-container button:hover {
+  background-color: #b71c1c;
+}
+/* Green Call Button */
+.call-btn {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px 0;
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.call-btn:hover {
+  background-color: #1b5e20;
+  transform: scale(1.03);
+}
+.copy-btn {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px 0;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background-color: #125ea9;
+}
+.no-results {
+  text-align: center;
+  padding: 24px;
+  color: #888;
+  font-size: 15px;
+}
+
+/*Mobile Responsive*/
+@media (max-width: 768px) {
+
+  .filter-block {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .results-container {
+    width: 95%;
+  }
+
+  .donor-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 6px;
+    padding: 12px;
+  }
+  .confirmation-container {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+  }
+
+  .confirmation-card {
+    width: 95%;
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .confirmation-container h2 {
+    font-size: 18px;
+  }
+
+  .confirmation-card p {
+    font-size: 14px;
+  }
+
+  .confirmation-container button {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
