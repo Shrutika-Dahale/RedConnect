@@ -58,31 +58,24 @@ button:disabled {
   cursor: not-allowed;
 }
 /* Mobile Responsive */
-@media (max-width: 768px) {
-
-  .Login-container {
+@media (max-width: 480px) {
+  .Login-card {
+    width: 100%;
     padding: 20px;
   }
 
-  .Login-card {
-    width: 100%;
-    max-width: 350px;
-    padding: 30px 20px;
-  }
-
   .Login-card h1 {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .Login-card input {
-    width: 100%;
     font-size: 14px;
+    padding: 10px;
   }
 
   .Login-card button {
     width: 100%;
-    margin: 10px 0;
+    margin: 8px 0;
     font-size: 14px;
   }
 }
-
